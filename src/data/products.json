@@ -1,0 +1,138 @@
+[
+    {
+        "id": 2,
+        "name": "FLOWER EMBROIDERED HOODIE",
+        "ref": "CMNT-HD-FLW",
+        "price": 165,
+        "type": "hoodie",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "image": "/assets/products/FLOWER-HOODIE.png"
+    },
+    {
+        "id": 3,
+        "name": "SNAKE REPTILIAN WIDE LEG SWEATPANTS",
+        "ref": "CMNT-PT-SCR",
+        "price": 135,
+        "type": "pants",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "image": "/assets/products/SNAKE-PANTS.png"
+    },
+    {
+        "id": 4,
+        "name": "SPIDERLILY WIDE LEG SWEATPANTS",
+        "ref": "CMNT-PT-SPL",
+        "price": 140,
+        "type": "pants",
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "image": "/assets/products/SPIDERLILY-PANTS.png"
+    },
+    {
+        "id": 5,
+        "name": "YURI LILY PASTEL POLO",
+        "ref": "CMNT-PL-YUR",
+        "price": 95,
+        "type": "polo",
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "image": "/assets/products/LILY-POLO.png"
+    },
+    {
+        "id": 7,
+        "name": "GLOBAL SERIES: ESPAÑA MATADOR",
+        "ref": "CMNT-GLBL-ES",
+        "price": 110,
+        "type": "polo",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "image": "/assets/products/SPAIN-POLO.png"
+    },
+    {
+        "id": 8,
+        "name": "GLOBAL SERIES: JAPAN KATANA",
+        "ref": "CMNT-GLBL-JP",
+        "price": 110,
+        "type": "polo",
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "image": "/assets/products/JAPAN-POLO.png"
+    },
+    {
+        "id": 9,
+        "name": "GLOBAL SERIES: GYE NYAME",
+        "ref": "CMNT-GLBL-GH",
+        "price": 110,
+        "type": "polo",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "image": "/assets/products/GHANA-POLO.png"
+    },
+    {
+        "id": 10,
+        "name": "GLOBAL SERIES: FRANCE TOUR",
+        "ref": "CMNT-GLBL-FR",
+        "price": 110,
+        "type": "polo",
+        "sizes": [
+            "S",
+            "M",
+            "L"
+        ],
+        "image": "/assets/products/FRANCE-POLO.png"
+    },
+    {
+        "id": 11,
+        "name": "GLOBAL SERIES: CRISTO REDENTOR",
+        "ref": "CMNT-GLBL-BR",
+        "price": 110,
+        "type": "polo",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "image": "/assets/products/BRAZIL-POLO.png"
+    },
+    {
+        "name": "LADY LIBERTY POLO",
+        "ref": "CMNT-LLH-POL",
+        "price": 22.09,
+        "type": "polo",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL"
+        ],
+        "image": "/assets/products/CHATGPT_IMAGE_APR_21__2026__10_53_57_AM__1___1__1779269861501.png",
+        "id": 12
+    }
+]

@@ -1,0 +1,23 @@
+name: cemented_flutter
+description: Flutter port of Cemented website (minimal scaffold)
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/products.json
+    # If you copy product images, add the folder here:
+    # - assets/images/products/
